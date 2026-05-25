@@ -1,0 +1,82 @@
+Build me a personal mobile app for Japleen Kaur using a single file (vanilla HTML, CSS, and JavaScript — no frameworks, no build tools). Use Three.js via CDN for the galaxy. The file should be fully self-contained and openable in any browser.
+
+
+SECTION 1 — HERO
+Page loads with a cinematic countdown: 10 down to 1 in bold monospace font on a pure black background, styled like a NASA launch sequence. After 1, the screen explodes outward into deep space. Tagline fades in: "From Punjab to production — building technology that makes complex things feel simple."
+
+SECTION 2 — GALAXY
+Scrolling reveals a galaxy made of falling binary (0s and 1s) and code fragments that cascade like a waterfall and twist into a Milky Way spiral. Use three.js or tsparticles for glowing, physics-based particles. Six planets orbit the galaxy center — each pulses gently and shows a label on hover:
+
+🪐 CS Projects (deep indigo ringed planet)
+👑 Pageantry (glowing golden planet)
+🏸 Hobbies & ECA (lush green planet)
+🎓 Education & Research (cool blue-purple planet)
+💼 Work Experience (sleek silver planet)
+🌍 Origin Story (warm terracotta planet)
+
+
+SECTION 3 — PLANET DRILL-DOWN
+Clicking a planet triggers a cinematic zoom-in. The planet surface shows continents — each one is a card item. Hovering or clicking a continent opens a holographic floating panel (glowing border, dark frosted glass background) with title, description, key detail, and outcome. Escape or a back button zooms back out to the galaxy.
+Planet continents:
+CS Projects:
+
+PitchSafe — Full-stack ML injury prediction platform (React, Node.js, Flask, Docker, Supabase). Built through UofT's Technology Leadership cohort. Coolest detail: orchestrated a multi-service Docker Compose stack across three containers. Presented at Schwartz Reisman Innovation Campus.
+Courseography — Production Haskell codebase, UofT CS Dept, supervised by Prof. David Liu. Used daily by thousands of UofT students.
+Speech-to-ASL Pipeline — ML pipeline at RBC Borealis AI (Python, Pandas, scikit-learn). ASL has its own grammar — the pipeline handles grammatical reordering, not just word substitution.
+LangChain Marketing Agent — Autonomous OpenAI/LangChain agent at Lighthawz Consulting. Careful schema design prevented hallucinated tool calls.
+RAG Pipeline — Built at SAVI Finance to surface accurate financial info from proprietary docs via LLM retrieval.
+
+Pageantry:
+
+Miss International Canada 2026
+Miss Universe Punjab — audition intro developed and delivered
+TEDx performer — public speaking and personal storytelling
+
+Hobbies & ECA:
+
+Badminton — captain of UofT university team
+Archery — competitive
+Victoria College Choir — performer
+Hiking & Tennis — Vancouver's North Shore and Stanley Park
+Vedic Astrology — deep personal study and cultural connection
+Girls' Robotics Club — co-founded in rural Punjab to open STEM doors for girls
+
+Education & Research:
+
+CS Specialist, Technology Leadership focus, UofT (Victoria College, Class of 2028) — Dean's List, International Scholar Award, ASIP co-op, ASIP Ambassador 2025-26
+PRISM — undergraduate AI & healthcare research (passive wearable sensing for behavioral signals, ADHD focus)
+ROP253 WasteWise — qualitative labor economics field research, Prof. Yanyou Chen
+Key courses: CSC311 ML, CSC263 Data Structures, CSC209 Systems Programming (C, TCP sockets), MAT235, STA238
+
+Work Experience:
+
+RBC Borealis AI — ML intern, Speech-to-ASL pipeline
+SAVI Finance — RAG pipeline intern
+Lighthawz Consulting — LangChain autonomous agent developer
+Best Buy — Sales Associate, Vancouver (Sept 2025–Apr 2026)
+Sky High Institute, Punjab — Branch Manager (family language education business founded by her mother)
+
+Origin Story:
+
+Grew up in rural Punjab as one of very few girls in STEM — co-founded a girls' robotics club, began teaching at Sky High Institute as a teenager
+Moved to Canada alone at age 16 as an international student
+Lifelong commitment to STEM equity, access, and community-building — from Punjab to UofT Orientation Leader to ASIP Ambassador
+
+
+SECTION 4 — CONTACT
+Mission control panel aesthetic. Form fields (Name, Email, Message) styled as terminal/instrument inputs. On submit, a rocket launches — animated spaceship flies up through stars with a particle trail. Make it joyful.
+
+STYLE
+
+Dark space throughout: deep black, electric indigo, warm saffron/gold, soft white glow
+Bold geometric sans-serif headings, monospace for binary/code
+Smooth scroll, cinematic transitions, fully responsive (mobile: simplified solar system)
+Inspired by: Linear.app, Stripe, Rauno.me
+
+
+SOCIAL + CONTACT
+
+LinkedIn: linkedin.com/in/japleen-kaur (confirm handle)
+GitHub: github.com/japleen-kaur (confirm handle)
+Email: (add your email)
+Photo: (add your headshot URL)

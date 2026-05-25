@@ -1,3 +1,4 @@
+![Uploading Screenshot 2026-05-24 at 8.05.23 PM.png…]()
 # 🚀 Build Your Personal Portfolio Website
 
 ### A step-by-step workshop — no coding experience required
@@ -83,7 +84,10 @@ I will answer your questions. Ask me one section at a time, starting with identi
 
 ## Step 2 — Build your site with Lovable
 
-**2a.** Go to [lovable.dev](https://lovable.dev/invite/CAQ3OL3) and sign up for a free account.
+**2a.** Go to [lovable.dev](https://lovable.dev/invite/CAQ3OL3) and sign up for a free account. <img width="134" height="124" alt="Screenshot 2026-05-24 at 8 05 44 PM" src="https://github.com/user-attachments/assets/e73a1910-8610-4c74-b751-79d68f88731d" />
+
+or using emergent ai: https://app.emergent.sh/register?ref=japl913068 
+
 
 **2b.** Click **"New project"**.
 

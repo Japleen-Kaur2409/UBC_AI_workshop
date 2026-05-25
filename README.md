@@ -1,4 +1,4 @@
-![Uploading Screenshot 2026-05-24 at 8.05.23 PM.png…]()
+
 # 🚀 Build Your Personal Portfolio Website
 
 ### A step-by-step workshop — no coding experience required
